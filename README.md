@@ -168,3 +168,45 @@ SecureNetMonitor employs a modular, multi-threaded architecture:
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 ## Disclaimer
 SecureNetMonitor was designed through assisted conceptual development for legitimate security research and network administration. Always ensure you have authorization to monitor any networks you don't own. Unauthorized network monitoring may be illegal in your jurisdiction.
+
+## Development Methodology & Transparency
+
+I developed this project as an independent cybersecurity research
+
+and programming exercise, with AI-assisted development using Claude.
+
+I established the project's conceptual framework, functional
+
+requirements, detection methodologies, anticipated limitations,
+
+and prospective threat intelligence integration sources.
+
+Claude assisted with programming syntax, implementation,
+
+technical recommendations, and preliminary detection thresholds.
+
+I manually entered the source code to familiarize myself with
+
+its structure, functionality, and underlying programming concepts.
+
+Development and initial execution testing were conducted locally
+
+on an Apple Silicon MacBook Pro M3 Pro using JetBrains PyCarm.
+
+Initial testing confirmed execution and data collection through
+
+generated logs. No anomalous activity was observed during these
+
+sessions. Detection accuracy, false-positive rates, and overall
+
+effectiveness have not yet been empirically validated.
+
+Development was temporarily paused due to personal circumstances.
+
+Future work includes independent implementation improvements,
+
+controlled testing, threat intelligence integration, and
+
+comprehensive validation.
+
+This project remains an experimental research prototype.
